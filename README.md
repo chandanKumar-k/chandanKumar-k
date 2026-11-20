@@ -19,14 +19,14 @@
 [C]
 
 ###  Backend & Systems Architecture
-![Data Structures & Algorithms]
-![FastAPI]
-![Flask]
+[Data Structures & Algorithms]
+[FastAPI]
+[Flask]
 
 ###  Developer Tools & Networking
-![Git]
-![GitHub]
-![VS Code]
+[Git]
+[GitHub]
+[VS Code]
 
 ---
 
