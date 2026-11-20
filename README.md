@@ -14,9 +14,9 @@
 ##  Technical Skill Stack
 
 ###  Languages
-![C++]
-![Python]
-![C]
+[C++]
+[Python]
+[C]
 
 ###  Backend & Systems Architecture
 ![Data Structures & Algorithms]
