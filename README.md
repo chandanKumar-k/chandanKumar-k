@@ -1,7 +1,21 @@
-# Hi, I'm Chandan Kumar K 👋
+<p align="center">
+  <img src="./bengaluru.gif" width="100%" alt="Chandan Kumar K in Bengaluru — backend engineering, C++ and Python, applied machine learning" />
+</p>
 
-**B.Tech in Computer Science & Engineering** · PES University, Electronic City Campus  
-Bengaluru, India · Class of 2028 · [All repositories](https://github.com/chandanKumar-k?tab=repositories)
+<p align="center">
+  <strong>B.Tech in Computer Science &amp; Engineering</strong> · PES University, Electronic City Campus<br />
+  Bengaluru, India · Class of 2028
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=chandanKumar-k&amp;label=Profile+views&amp;color=7155c7&amp;style=for-the-badge" alt="Profile views" />
+</p>
+
+<p align="center">
+  <a href="#featured-projects">Featured projects</a> &nbsp;·&nbsp;
+  <a href="#technical-skills">Technical skills</a> &nbsp;·&nbsp;
+  <a href="https://github.com/chandanKumar-k?tab=repositories">All repositories</a>
+</p>
 
 I build **backend systems and developer tools** in C++ and Python. My current focus is using machine learning to decide which software tests to run first.
 
