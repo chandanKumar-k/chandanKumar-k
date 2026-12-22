@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./bengaluru.gif" width="100%" alt="Chandan Kumar K in Bengaluru — backend engineering, C++ and Python, applied machine learning" />
+  <img src="./banner.svg" width="100%" alt="Chandan Kumar K in Bengaluru — backend engineering, C++ and Python, applied machine learning" />
 </p>
 
 <p align="center">
